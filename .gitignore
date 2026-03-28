@@ -1,0 +1,10 @@
+.DS_Store
+.tmp/
+dist/
+
+DerivedData/
+build/
+
+*.xcresult
+
+xcuserdata/

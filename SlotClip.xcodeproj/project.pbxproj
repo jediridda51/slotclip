@@ -1,0 +1,404 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1B2C3D4E5F6000000001101 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003001 /* AppDelegate.swift */; };
+		A1B2C3D4E5F6000000001102 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003002 /* AppModel.swift */; };
+		A1B2C3D4E5F6000000001103 /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003003 /* DesignTokens.swift */; };
+		A1B2C3D4E5F6000000001104 /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003004 /* HotkeyManager.swift */; };
+		A1B2C3D4E5F6000000001105 /* HUDWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003005 /* HUDWindowController.swift */; };
+		A1B2C3D4E5F6000000001106 /* MenuBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003007 /* MenuBarController.swift */; };
+		A1B2C3D4E5F6000000001107 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003008 /* Models.swift */; };
+		A1B2C3D4E5F6000000001108 /* SetupAssistantWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003009 /* SetupAssistantWindowController.swift */; };
+		A1B2C3D4E5F6000000001109 /* SlotStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003010 /* SlotStore.swift */; };
+		A1B2C3D4E5F6000000001110 /* SystemServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003011 /* SystemServices.swift */; };
+		A1B2C3D4E5F6000000001111 /* UseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003012 /* UseCases.swift */; };
+		A1B2C3D4E5F6000000001112 /* LaunchAtLoginController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003013 /* LaunchAtLoginController.swift */; };
+		A1B2C3D4E5F6000000001113 /* SetupAssistantController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003014 /* SetupAssistantController.swift */; };
+		A1B2C3D4E5F6000000001114 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003015 /* main.swift */; };
+		A1B2C3D4E5F6000000001115 /* QuickActionController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003016 /* QuickActionController.swift */; };
+		A1B2C3D4E5F6000000001116 /* SlotClip.icns in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000003017 /* SlotClip.icns */; };
+		A1B2C3D4E5F6000000002101 /* MenuViewDataBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000004001 /* MenuViewDataBuilderTests.swift */; };
+		A1B2C3D4E5F6000000002102 /* SlotStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000004002 /* SlotStoreTests.swift */; };
+		A1B2C3D4E5F6000000002103 /* UseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000004003 /* UseCaseTests.swift */; };
+		A1B2C3D4E5F6000000002104 /* LaunchAtLoginControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000004004 /* LaunchAtLoginControllerTests.swift */; };
+		A1B2C3D4E5F6000000002105 /* SetupAssistantStateBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F6000000004005 /* SetupAssistantStateBuilderTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A1B2C3D4E5F6000000008101 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1B2C3D4E5F6000000009999 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1B2C3D4E5F6000000008001;
+			remoteInfo = SlotClip;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A1B2C3D4E5F6000000003001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003002 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003003 /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003004 /* HotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManager.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003005 /* HUDWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HUDWindowController.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003006 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003007 /* MenuBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarController.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003008 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003009 /* SetupAssistantWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupAssistantWindowController.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003010 /* SlotStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlotStore.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003011 /* SystemServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemServices.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003012 /* UseCases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCases.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003013 /* LaunchAtLoginController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginController.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003014 /* SetupAssistantController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupAssistantController.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003015 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003016 /* QuickActionController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickActionController.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000003017 /* SlotClip.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = SlotClip.icns; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000004001 /* MenuViewDataBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuViewDataBuilderTests.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000004002 /* SlotStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlotStoreTests.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000004003 /* UseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCaseTests.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000004004 /* LaunchAtLoginControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginControllerTests.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000004005 /* SetupAssistantStateBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupAssistantStateBuilderTests.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F6000000005001 /* SlotClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SlotClip.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F6000000005002 /* SlotClipTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SlotClipTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1B2C3D4E5F6000000006002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D4E5F6000000007002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D4E5F6000000006003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F6000000001116 /* SlotClip.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1B2C3D4E5F6000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F6000000000003 /* SlotClip */,
+				A1B2C3D4E5F6000000000004 /* SlotClipTests */,
+				A1B2C3D4E5F6000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1B2C3D4E5F6000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F6000000005001 /* SlotClip.app */,
+				A1B2C3D4E5F6000000005002 /* SlotClipTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4E5F6000000000003 /* SlotClip */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F6000000003001 /* AppDelegate.swift */,
+				A1B2C3D4E5F6000000003002 /* AppModel.swift */,
+				A1B2C3D4E5F6000000003003 /* DesignTokens.swift */,
+				A1B2C3D4E5F6000000003004 /* HotkeyManager.swift */,
+				A1B2C3D4E5F6000000003005 /* HUDWindowController.swift */,
+				A1B2C3D4E5F6000000003006 /* Info.plist */,
+				A1B2C3D4E5F6000000003013 /* LaunchAtLoginController.swift */,
+				A1B2C3D4E5F6000000003007 /* MenuBarController.swift */,
+				A1B2C3D4E5F6000000003008 /* Models.swift */,
+				A1B2C3D4E5F6000000003015 /* main.swift */,
+				A1B2C3D4E5F6000000003016 /* QuickActionController.swift */,
+				A1B2C3D4E5F6000000003017 /* SlotClip.icns */,
+				A1B2C3D4E5F6000000003014 /* SetupAssistantController.swift */,
+				A1B2C3D4E5F6000000003009 /* SetupAssistantWindowController.swift */,
+				A1B2C3D4E5F6000000003010 /* SlotStore.swift */,
+				A1B2C3D4E5F6000000003011 /* SystemServices.swift */,
+				A1B2C3D4E5F6000000003012 /* UseCases.swift */,
+			);
+			path = SlotClip;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4E5F6000000000004 /* SlotClipTests */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F6000000004001 /* MenuViewDataBuilderTests.swift */,
+				A1B2C3D4E5F6000000004004 /* LaunchAtLoginControllerTests.swift */,
+				A1B2C3D4E5F6000000004005 /* SetupAssistantStateBuilderTests.swift */,
+				A1B2C3D4E5F6000000004002 /* SlotStoreTests.swift */,
+				A1B2C3D4E5F6000000004003 /* UseCaseTests.swift */,
+			);
+			path = SlotClipTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1B2C3D4E5F6000000008001 /* SlotClip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D4E5F6000000009001 /* Build configuration list for PBXNativeTarget "SlotClip" */;
+			buildPhases = (
+				A1B2C3D4E5F6000000006001 /* Sources */,
+				A1B2C3D4E5F6000000006002 /* Frameworks */,
+				A1B2C3D4E5F6000000006003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SlotClip;
+			packageProductDependencies = (
+			);
+			productName = SlotClip;
+			productReference = A1B2C3D4E5F6000000005001 /* SlotClip.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A1B2C3D4E5F6000000008002 /* SlotClipTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D4E5F6000000009002 /* Build configuration list for PBXNativeTarget "SlotClipTests" */;
+			buildPhases = (
+				A1B2C3D4E5F6000000007001 /* Sources */,
+				A1B2C3D4E5F6000000007002 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1B2C3D4E5F6000000008102 /* PBXTargetDependency */,
+			);
+			name = SlotClipTests;
+			packageProductDependencies = (
+			);
+			productName = SlotClipTests;
+			productReference = A1B2C3D4E5F6000000005002 /* SlotClipTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1B2C3D4E5F6000000009999 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					A1B2C3D4E5F6000000008001 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					A1B2C3D4E5F6000000008002 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = A1B2C3D4E5F6000000009003 /* Build configuration list for PBXProject "SlotClip" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A1B2C3D4E5F6000000000001;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A1B2C3D4E5F6000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1B2C3D4E5F6000000008001 /* SlotClip */,
+				A1B2C3D4E5F6000000008002 /* SlotClipTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1B2C3D4E5F6000000006001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F6000000001101 /* AppDelegate.swift in Sources */,
+				A1B2C3D4E5F6000000001102 /* AppModel.swift in Sources */,
+				A1B2C3D4E5F6000000001103 /* DesignTokens.swift in Sources */,
+				A1B2C3D4E5F6000000001104 /* HotkeyManager.swift in Sources */,
+				A1B2C3D4E5F6000000001105 /* HUDWindowController.swift in Sources */,
+				A1B2C3D4E5F6000000001112 /* LaunchAtLoginController.swift in Sources */,
+				A1B2C3D4E5F6000000001106 /* MenuBarController.swift in Sources */,
+				A1B2C3D4E5F6000000001107 /* Models.swift in Sources */,
+				A1B2C3D4E5F6000000001114 /* main.swift in Sources */,
+				A1B2C3D4E5F6000000001115 /* QuickActionController.swift in Sources */,
+				A1B2C3D4E5F6000000001113 /* SetupAssistantController.swift in Sources */,
+				A1B2C3D4E5F6000000001108 /* SetupAssistantWindowController.swift in Sources */,
+				A1B2C3D4E5F6000000001109 /* SlotStore.swift in Sources */,
+				A1B2C3D4E5F6000000001110 /* SystemServices.swift in Sources */,
+				A1B2C3D4E5F6000000001111 /* UseCases.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1B2C3D4E5F6000000007001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F6000000002101 /* MenuViewDataBuilderTests.swift in Sources */,
+				A1B2C3D4E5F6000000002104 /* LaunchAtLoginControllerTests.swift in Sources */,
+				A1B2C3D4E5F6000000002105 /* SetupAssistantStateBuilderTests.swift in Sources */,
+				A1B2C3D4E5F6000000002102 /* SlotStoreTests.swift in Sources */,
+				A1B2C3D4E5F6000000002103 /* UseCaseTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A1B2C3D4E5F6000000008102 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1B2C3D4E5F6000000008001 /* SlotClip */;
+			targetProxy = A1B2C3D4E5F6000000008101 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A1B2C3D4E5F6000000009101 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A1B2C3D4E5F6000000009102 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A1B2C3D4E5F6000000009201 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				ICON_FILE = SlotClip.icns;
+				INFOPLIST_FILE = SlotClip/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.SlotClip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Debug;
+		};
+		A1B2C3D4E5F6000000009202 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				ICON_FILE = SlotClip.icns;
+				INFOPLIST_FILE = SlotClip/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.SlotClip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Release;
+		};
+		A1B2C3D4E5F6000000009301 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_TESTABILITY = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.SlotClipTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SlotClip.app/Contents/MacOS/SlotClip";
+			};
+			name = Debug;
+		};
+		A1B2C3D4E5F6000000009302 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.SlotClipTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SlotClip.app/Contents/MacOS/SlotClip";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1B2C3D4E5F6000000009001 /* Build configuration list for PBXNativeTarget "SlotClip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D4E5F6000000009201 /* Debug */,
+				A1B2C3D4E5F6000000009202 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D4E5F6000000009002 /* Build configuration list for PBXNativeTarget "SlotClipTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D4E5F6000000009301 /* Debug */,
+				A1B2C3D4E5F6000000009302 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D4E5F6000000009003 /* Build configuration list for PBXProject "SlotClip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D4E5F6000000009101 /* Debug */,
+				A1B2C3D4E5F6000000009102 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1B2C3D4E5F6000000009999 /* Project object */;
+}
